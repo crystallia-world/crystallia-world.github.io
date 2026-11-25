@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عالم كريستاليا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=73">
+</head>
+<body>
+<div class="embers" id="embers"></div>
+
+<header class="hero">
+  <p class="kicker">من عوالم رواية كريستاليا</p>
+  <h1>عالَم كريستاليا</h1>
+  <p class="sub">خريطة الممالك وشخصياتها — تجوّل بين الممالك وتعرّف على أهلها</p>
+  <nav class="topnav">
+    <a href="#map">الخريطة</a>
+    <a href="#kingdoms">الممالك</a>
+    <a href="#p4">الجزء الرابع</a>
+  </nav>
+</header>
+
+<section id="map" class="map-section">
+  <h2>الخريطة</h2>
+  <div class="stagenav" id="stageNav">
+    <a href="#stage=all" data-st="all" class="active">العالم كله</a>
+    <a href="#stage=p1" data-st="p1">الجزء الأول</a>
+    <a href="#stage=p2" data-st="p2">الجزء الثاني</a>
+    <a href="#stage=p3" data-st="p3">الجزء الثالث</a>
+    <a href="#stage=p4" data-st="p4">الجزء الرابع 🔒</a>
+    <a href="#journal" data-st="journal" class="journal-link">جريدة كريستاليا</a>
+  </div>
+  <div class="map-wrap" id="mapWrap"></div>
+  <p class="hint">اضغط على أي مملكة لتفتح صفحتها</p>
+</section>
+
+<section id="kingdoms">
+  <h2>الممالك وشخصياتها</h2>
+  <div id="kingdomSections"></div>
+</section>
+
+<section id="journal">
+  <div class="j-content" id="journalContent"></div>
+</section>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card">
+    <button class="close" id="modalClose" aria-label="إغلاق">✕</button>
+    <img id="modalImg" alt="">
+    <div class="modal-body">
+      <h3 id="modalName"></h3>
+      <p class="role" id="modalRole"></p>
+      <p class="traits" id="modalTraits"></p>
+      <button id="modalSpoiler" class="spoiler-btn" hidden>🔒 عرض الحرق — أحداث الجزء الرابع</button>
+      <p class="events" id="modalEvents"></p>
+      <div class="chat" id="modalChat">
+        <div class="chat-h" id="chatH">💬 تحدث مع الشخصية</div>
+        <div class="chat-log" id="chatLog"></div>
+        <div class="chat-chips" id="chatChips">
+          <button type="button" data-q="who">مين إنت؟</button>
+          <button type="button" data-q="traits">صِف نفسك</button>
+          <button type="button" data-q="story">احكِ قصتك</button>
+          <button type="button" data-q="kingdom">حدثني عن مملكتك</button>
+        </div>
+        <form class="chat-form" id="chatForm">
+          <input type="text" id="chatInput" placeholder="اسأل سؤالًا آخر…" autocomplete="off">
+          <button type="submit">أرسل</button>
+        </form>
+      </div>
+      <p class="kingdom" id="modalKingdom"></p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>عالم كريستاليا — موقع مصاحب للرواية · من نفس عائلة timenovel.github.io</p>
+</footer>
+
+<script src="data.js?v=73"></script>
+<script src="app.js?v=73"></script>
+<script src="world3d.js?v=73" defer></script>
+</body>
+</html>
